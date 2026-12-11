@@ -1,0 +1,15 @@
+node_modules/
+android/
+ios/
+build/
+*.apk
+*.aab
+
+# 비밀값·서명 키는 저장소에 올리지 않는다
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+signing-key-info.txt
+supabase/.temp/
